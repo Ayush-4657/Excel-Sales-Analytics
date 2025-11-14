@@ -7,10 +7,12 @@ Develop and implement customer efficiency reports at the set intervals. Analyze 
 ### Purpose of Sales Analytics:
 Allow the company to manage and assess their activities regarding sales as well as their performance in selling.
 
-* Importance of Analyzing Sales Data:
+#### Importance of Analyzing Sales Data:
+  
 Spot the sales activities in cyclic patterns. Illustrate critical parameters. Improve the accuracy of the estimations and fine-tuning of the sales strategy.
 
-* Role of Reports:
+#### Role of Reports:
+
 Establish customer discounts that are valid and worthwhile. Assist negotiations with certain consumers. Spot possible areas where the company can expand its business into new emerging markets.
 
 # Finance Report
@@ -23,10 +25,12 @@ Prepare Profit and Loss (P&L) accounts by Fiscal Year & Months. Prepare Profit a
 
 Analyze financial results, assist in decision making, and aid in stakeholder communication.
 
-* Importance of Analyzing Financial Data:
+#### Importance of Analyzing Financial Data:
+
 Perform peer comparisons and trend analysis. Provide basis for setting budgets and projections. Maintain fiscal soundness and business risk.
 
-* Role of Reports:
+#### Role of Reports:
+
 Integrate financial control and relate it towards strategic objectives. Instilling the confidence towards the company’s finances. Enhancing spending and revenues while tracking the profitability of corporate initiatives.
 
 # Skills and Competences
